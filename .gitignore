@@ -1,0 +1,23 @@
+# API 密钥
+.env
+config/agent.yml
+config/rag.yml
+config/chroma.yml
+config/prompt.yml
+
+# Python 字节码缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 运行日志
+logs/
+
+# 向量数据库持久化数据
+data/
+
+# IDE 配置
+.vscode/
+
+# 临时文件
+txt.txt
