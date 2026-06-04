@@ -16,6 +16,15 @@ logs/
 # 向量数据库持久化数据
 data/
 
+# chroma_db
+chroma_db/
+
+# md5文件
+md5.text
+
+# 测试文件
+/test*
+
 # IDE 配置
 .vscode/
 
